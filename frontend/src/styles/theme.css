@@ -1,0 +1,66 @@
+/* Design tokens. Brand: #2C3531 charcoal, #116466 teal, #D9B08C beige, #FFCB9C peach. */
+:root {
+  --charcoal: #2c3531;
+  --teal: #116466;
+  --teal-dark: #0c4e50;
+  --beige: #d9b08c;
+  --peach: #ffcb9c;
+
+  --bg: #f4f6f5;
+  --surface: #ffffff;
+  --surface-2: #eef1ef;
+  --surface-3: #e5eae7;
+  --border: #dfe5e2;
+  --border-strong: #c6cfca;
+  --text: #1c2522;
+  --text-2: #4f5b56;
+  --text-3: #72807a;
+  --accent: #116466;          /* teal used as text/icon colour */
+  --accent-soft: #e3f0ef;
+  --warm-soft: #fff1e3;
+  --warm-ink: #8a5a2b;
+  --success: #1c7a50;
+  --success-soft: #e2f3ea;
+  --warning: #9a6512;
+  --warning-soft: #fff0d6;
+  --danger: #b03a2a;
+  --danger-soft: #fbe7e3;
+  --focus: #116466;
+
+  --radius-sm: 8px;
+  --radius: 12px;
+  --radius-lg: 20px;
+  --shadow-1: 0 1px 2px rgba(28, 37, 34, 0.06);
+  --shadow-2: 0 10px 30px -12px rgba(28, 37, 34, 0.18);
+  --nav-h: 64px;
+
+  --font-display: "Bricolage Grotesque", "Segoe UI", system-ui, sans-serif;
+  --font-body: "Instrument Sans", "Segoe UI", system-ui, -apple-system, sans-serif;
+  color-scheme: light;
+}
+
+[data-theme="dark"] {
+  --bg: #141917;
+  --surface: #1c2320;
+  --surface-2: #232c28;
+  --surface-3: #2c3732;
+  --border: #2f3b36;
+  --border-strong: #42514a;
+  --text: #edf2ef;
+  --text-2: #b0bdb6;
+  --text-3: #86948d;
+  --accent: #62c6c8;
+  --accent-soft: #19393a;
+  --warm-soft: #3a2d21;
+  --warm-ink: #f1c9a2;
+  --success: #5fd09b;
+  --success-soft: #1a3a2b;
+  --warning: #f0c36a;
+  --warning-soft: #3b2f17;
+  --danger: #ff9b8b;
+  --danger-soft: #3d1f1a;
+  --focus: #62c6c8;
+  --shadow-1: 0 1px 2px rgba(0, 0, 0, 0.4);
+  --shadow-2: 0 10px 30px -12px rgba(0, 0, 0, 0.6);
+  color-scheme: dark;
+}

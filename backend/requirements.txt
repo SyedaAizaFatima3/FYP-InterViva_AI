@@ -1,0 +1,11 @@
+Django>=5.0,<5.3
+djangorestframework>=3.15,<3.17
+djangorestframework-simplejwt>=5.3,<5.6
+django-cors-headers>=4.4,<5
+python-dotenv>=1.0
+requests>=2.32
+Pillow>=10.3.0
+# Optional production extras (not needed for local SQLite development):
+# psycopg2-binary>=2.9     # PostgreSQL
+# mysqlclient>=2.2         # MySQL (needs build tools on Windows)
+# gunicorn>=22.0
